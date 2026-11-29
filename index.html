@@ -19,13 +19,9 @@
   <meta name="robots" content="noindex, nofollow">
   <!-- Keep noindex for the whole fake-door test. Remove only at an intentional launch. -->
 
-  <!--
-    ADS_CONVERSION_TAG (slot)
-    Paste the Google Ads global site tag here only after Studio Lead's go,
-    using the values from Acquisition. Leave commented in the template.
-      <script async src="https://www.googletagmanager.com/gtag/js?id=ADS_TAG_ID_FROM_ACQUISITION"></script>
-      <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','ADS_TAG_ID_FROM_ACQUISITION');</script>
-  -->
+  <!-- Google Ads global site tag (account 289-948-3184, conversion action 7922233871 "iPhone backup early access signup") -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18402086716"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-18402086716');</script>
 
   <style>
     :root {
@@ -225,12 +221,11 @@
       // Let the native POST to the hidden iframe start before hiding the form.
       setTimeout(function () {
         showSignedUp();
-        // ADS_CONVERSION_HOOK: fires once, only when the thank-you state shows.
-        // Uncomment after the Ads tag is installed; replace ADS_SEND_TO_FROM_ACQUISITION.
-        // if (!window.__fakeDoorConversionSent && typeof gtag === 'function') {
-        //   window.__fakeDoorConversionSent = true;
-        //   gtag('event', 'conversion', { 'send_to': 'ADS_SEND_TO_FROM_ACQUISITION' });
-        // }
+        // Ads conversion: fires once, only when the thank-you state shows.
+        if (!window.__fakeDoorConversionSent && typeof gtag === 'function') {
+          window.__fakeDoorConversionSent = true;
+          gtag('event', 'conversion', { 'send_to': 'AW-18402086716/S3rwCI_kzsEdELye5sZE' });
+        }
       }, 0);
       return true;
     }
