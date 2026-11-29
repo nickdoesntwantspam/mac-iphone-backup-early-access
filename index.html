@@ -190,6 +190,7 @@
       err.hidden = false;
       input.setAttribute('aria-invalid', 'true');
       input.focus();
+      if (err.scrollIntoView) err.scrollIntoView({ block: 'nearest' });
     }
 
     function clearEmailError(input) {
@@ -202,7 +203,7 @@
       var input = document.getElementById('email');
       if (!input) return;
       // Native required/type=email failures (empty, no @) block submit before onsubmit runs.
-      input.addEventListener('invalid', function () { showEmailError(input); });
+      input.addEventListener('invalid', function (e) { e.preventDefault(); showEmailError(input); });
       input.addEventListener('input', function () { clearEmailError(input); });
     })();
 
