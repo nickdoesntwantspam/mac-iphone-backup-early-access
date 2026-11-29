@@ -169,3 +169,6 @@ Issues reported, not changed: this was a static check only, so C4's in-browser 3
 - **Ads tag** still needed from Acquisition after Studio Lead's go.
 - **T1** is settled (descriptive "iPhone"/"Mac" in title and headline, footer disclaimer unchanged). Title/headline/footer were left as written.
 - Converter closed-state file is a draft only; it must not be swapped in until Dec 6, immediately before this page goes live, and after Acquisition pauses the converter campaign.
+
+## C3 resolved (2026-11-29)
+Studio Lead owns removal requests (holds Form edit access and deletes rows). The privacy line matches the live converter page word for word, so both route requests the same way.
