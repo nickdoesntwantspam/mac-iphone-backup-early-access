@@ -172,3 +172,6 @@ Issues reported, not changed: this was a static check only, so C4's in-browser 3
 
 ## C3 resolved (2026-11-29)
 Studio Lead owns removal requests (holds Form edit access and deletes rows). The privacy line matches the live converter page word for word, so both route requests the same way.
+
+## PM copy change (2026-11-29)
+- Card 2 adds "Planned to work with encrypted backups, using your backup password." (PM: spike confirms; worded "planned" per fake-door intent rule) and its own line "Messages already synced to iCloud may not be in a computer backup, so exports show only what's in the backup." iPad stays off. Pre-change copy: index.pre-pm-copy.html. No publish until Studio Lead's go.
